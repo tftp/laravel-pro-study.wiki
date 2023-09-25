@@ -1,0 +1,2 @@
+- Проект создавался с использованием sail [https://laravel.com/docs/10.x#laravel-and-docker](https://laravel.com/docs/10.x#laravel-and-docker)
+- Для подключения css и js в laravel 10 используется vite [https://laravel.com/docs/10.x/vite](https://laravel.com/docs/10.x/vite)
